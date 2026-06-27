@@ -1,0 +1,16 @@
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\bin\Debug\net10.0-windows\AutoMoveFile.exe
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\bin\Debug\net10.0-windows\AutoMoveFile.deps.json
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\bin\Debug\net10.0-windows\AutoMoveFile.runtimeconfig.json
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\bin\Debug\net10.0-windows\AutoMoveFile.dll
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\bin\Debug\net10.0-windows\AutoMoveFile.pdb
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.Form1.resources
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.csproj.GenerateResource.cache
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.AssemblyInfoInputs.cache
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.AssemblyInfo.cs
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.csproj.CoreCompileInputs.cache
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.dll
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\refint\AutoMoveFile.dll
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.pdb
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\AutoMoveFile.genruntimeconfig.cache
+C:\Users\Herman Pranoto\source\repos\AutoMoveFile\AutoMoveFile\obj\Debug\net10.0-windows\ref\AutoMoveFile.dll

@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\services\\filemoveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\services\\filemoveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\models\\duplicateaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\models\\duplicateaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\models\\moverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\models\\moverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\services\\filescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\services\\filescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\services\\fileoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\services\\fileoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\models\\progressreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\models\\progressreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\helpers\\settingshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\helpers\\settingshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\models\\movemethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\models\\movemethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|c:\\users\\herman pranoto\\source\\repos\\automovefile\\automovefile\\automovefile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DC75609E-0E83-42A2-9903-7DE22D426340}|AutoMoveFile\\AutoMoveFile.csproj|solutionrelative:automovefile\\automovefile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Form1.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.cs [Design]",
+              "RelativeToolTip": "AutoMoveFile\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:05:55.869Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Form1.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.cs",
+              "RelativeToolTip": "AutoMoveFile\\Form1.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowEUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:34:26.96Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Form1.Designer.cs",
+              "RelativeToolTip": "AutoMoveFile\\Form1.Designer.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAIwPAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:43:36.746Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileMoveService.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileMoveService.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Services\\FileMoveService.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileMoveService.cs",
+              "RelativeToolTip": "AutoMoveFile\\Services\\FileMoveService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:16:49.602Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DuplicateAction.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\DuplicateAction.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Models\\DuplicateAction.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\DuplicateAction.cs",
+              "RelativeToolTip": "AutoMoveFile\\Models\\DuplicateAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:09:36.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MoveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\MoveRequest.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Models\\MoveRequest.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\MoveRequest.cs",
+              "RelativeToolTip": "AutoMoveFile\\Models\\MoveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T04:05:02.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileScanner.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileScanner.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Services\\FileScanner.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileScanner.cs",
+              "RelativeToolTip": "AutoMoveFile\\Services\\FileScanner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:14:28.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileOperation.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileOperation.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Services\\FileOperation.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Services\\FileOperation.cs",
+              "RelativeToolTip": "AutoMoveFile\\Services\\FileOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:17:04.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProgressReport.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\ProgressReport.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Models\\ProgressReport.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\ProgressReport.cs",
+              "RelativeToolTip": "AutoMoveFile\\Models\\ProgressReport.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:09:43.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SettingsHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Helpers\\SettingsHelper.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Helpers\\SettingsHelper.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Helpers\\SettingsHelper.cs",
+              "RelativeToolTip": "AutoMoveFile\\Helpers\\SettingsHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:13:44.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Helpers\\FileHelper.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Helpers\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Helpers\\FileHelper.cs",
+              "RelativeToolTip": "AutoMoveFile\\Helpers\\FileHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:12:58.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MoveMethod.cs",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\MoveMethod.cs",
+              "RelativeDocumentMoniker": "AutoMoveFile\\Models\\MoveMethod.cs",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\Models\\MoveMethod.cs",
+              "RelativeToolTip": "AutoMoveFile\\Models\\MoveMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:09:31.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutoMoveFile",
+              "DocumentMoniker": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\AutoMoveFile.csproj",
+              "RelativeDocumentMoniker": "AutoMoveFile\\AutoMoveFile.csproj",
+              "ToolTip": "C:\\Users\\Herman Pranoto\\source\\repos\\AutoMoveFile\\AutoMoveFile\\AutoMoveFile.csproj",
+              "RelativeToolTip": "AutoMoveFile\\AutoMoveFile.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-27T03:07:11.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

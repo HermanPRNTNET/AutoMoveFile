@@ -57,3 +57,7 @@ TestResult.xml
 nunit-*.xml
 /.vs/AutoMoveFile.slnx/DesignTimeBuild/.dtbcache.v2
 /.vs/AutoMoveFile.slnx/FileContentIndex/36c3d439-6ba2-4200-860c-883b5355242d.vsidx
+
+bin/
+obj/
+.vs/

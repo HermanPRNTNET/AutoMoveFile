@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoMoveFile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93e68ad09621715ca21d881f4e9f1bb1eba34cd7")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoMoveFile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoMoveFile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,14 +1,15 @@
 using AutoMoveFile.Models;
 using AutoMoveFile.Services;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace AutoMoveFile
 {
-    public partial class Form1 : Form
+    public partial class MainForm : Form
     {
         FileMoveService fileMoveService = new FileMoveService();
 
 
-        public Form1()
+        public MainForm()
         {
             InitializeComponent();
         }
@@ -18,10 +19,7 @@ namespace AutoMoveFile
 
         }
 
-        string sourceFolderPath = string.Empty;
-        string destinationFolderPath = string.Empty;
         int filePerBatch = 0;
-
 
 
         private void browseSourceButton_Click(object sender, EventArgs e)
@@ -50,38 +48,98 @@ namespace AutoMoveFile
             }
         }
 
-        private void runProcessButton_Click(object sender, EventArgs e)
+        //private async void runProcessButton_Click(object sender, EventArgs e)
+        //{
+        //    if (!ValidateInput())
+        //        return;
+
+        //    sourceFolderPath = textBoxSource.Text.Trim();
+        //    destinationFolderPath = textBoxDestination.Text.Trim();
+
+        //    // Ambil MoveMethod
+        //    MoveMethod moveMethod = copyFileRadioB.Checked
+        //        ? MoveMethod.Copy
+        //        : MoveMethod.Move;
+
+        //    // Ambil DuplicateAction
+        //    DuplicateAction duplicateAction =
+        //        skipRadio.Checked ? DuplicateAction.Skip :
+        //        overwriteRadio.Checked ? DuplicateAction.Overwrite :
+        //        DuplicateAction.Rename;
+
+        //    MoveRequest moveRequest = new MoveRequest
+        //    {
+        //        SourceFolder = sourceFolderPath,
+        //        DestinationFolder = destinationFolderPath,
+        //        FilePerBatch = filePerBatch,
+        //        MoveMethod = moveMethod,
+        //        DuplicateAction = duplicateAction
+        //    };
+
+
+        //    fileMoveService.Process(moveRequest, report =>
+        //    {
+        //        // Update UI with progress information
+        //        //progressBar1.Value = report.Percentage;
+
+        //        //lblTotal.Text = report.TotalFiles.ToString();
+
+        //        //lblProcessed.Text = report.ProcessedFiles.ToString();
+
+        //        //lblRemaining.Text = report.RemainingFiles.ToString();
+
+        //        //lblCurrent.Text = report.CurrentFile;
+
+        //        //Application.DoEvents();
+        //    });
+        //}
+
+        private async void runProcessButton_Click(object sender, EventArgs e)
         {
             if (!ValidateInput())
                 return;
 
-            sourceFolderPath = textBoxSource.Text.Trim();
-            destinationFolderPath = textBoxDestination.Text.Trim();
-
-            // Ambil MoveMethod
-            MoveMethod moveMethod = copyFileRadioB.Checked
-                ? MoveMethod.Copy
-                : MoveMethod.Move;
-
-            // Ambil DuplicateAction
-            DuplicateAction duplicateAction =
-                skipRadio.Checked ? DuplicateAction.Skip :
-                overwriteRadio.Checked ? DuplicateAction.Overwrite :
-                DuplicateAction.Rename;
-
-            MoveRequest moveRequest = new MoveRequest
+            var moveRequest = new MoveRequest
             {
-                SourceFolder = sourceFolderPath,
-                DestinationFolder = destinationFolderPath,
+                SourceFolder = textBoxSource.Text.Trim(),
+                DestinationFolder = textBoxDestination.Text.Trim(),
                 FilePerBatch = filePerBatch,
-                MoveMethod = moveMethod,
-                DuplicateAction = duplicateAction
+                MoveMethod = copyFileRadioB.Checked ? MoveMethod.Copy : MoveMethod.Move,
+                DuplicateAction = skipRadio.Checked
+                    ? DuplicateAction.Skip
+                    : overwriteRadio.Checked
+                        ? DuplicateAction.Overwrite
+                        : DuplicateAction.Rename
             };
 
+            var progressPopup = new ProgressPopup();
 
-            fileMoveService.Process(moveRequest);
+            runProcessButton.Enabled = false;
+
+            try
+            {
+                progressPopup.Show(this);
+
+                await Task.Run(() =>
+                {
+                    fileMoveService.Process(moveRequest, report =>
+                    {
+                        progressPopup.UpdateProgress(report);
+                    });
+                });
+
+                MessageBox.Show("Process completed.");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+            finally
+            {
+                progressPopup.Close();
+                runProcessButton.Enabled = true;
+            }
         }
-
 
         // Validasi input sebelum memulai proses
         private bool ValidateInput()

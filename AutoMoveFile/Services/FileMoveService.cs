@@ -14,9 +14,12 @@ namespace AutoMoveFile.Services
         //    _request = request ?? throw new ArgumentNullException(nameof(request));
         //}
 
-        public void Process(MoveRequest request)
+        public void Process(MoveRequest request, Action<ProgressReport>? progress)
         {
             var files = Directory.GetFiles(request.SourceFolder);
+
+            int total = files.Length;
+            int processed = 0;
 
             foreach (var sourceFile in files)
             {
@@ -24,6 +27,15 @@ namespace AutoMoveFile.Services
                 string destinationFile = Path.Combine(request.DestinationFolder, fileName);
 
                 HandleFile(sourceFile, destinationFile, request);
+
+                processed++;
+
+                progress?.Invoke(new ProgressReport
+                {
+                    TotalFiles = total,
+                    ProcessedFiles = processed,
+                    CurrentFile = fileName
+                });
             }
         }
 
